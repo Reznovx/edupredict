@@ -1,0 +1,34 @@
+column,type,description_id,domain,role,reason
+school,categorical,Sekolah asal,GP|MS,excluded,"minimalkan fitur sensitif, identitas sekolah dan faktor tambahan; tidak diperlukan dalam scope awal"
+sex,categorical,Jenis kelamin,F|M,excluded,"minimalkan fitur sensitif, identitas sekolah dan faktor tambahan; tidak diperlukan dalam scope awal"
+age,integer,Usia dalam tahun,15–22,excluded,"minimalkan fitur sensitif, identitas sekolah dan faktor tambahan; tidak diperlukan dalam scope awal"
+address,categorical,Lokasi rumah,U|R,excluded,"minimalkan fitur sensitif, identitas sekolah dan faktor tambahan; tidak diperlukan dalam scope awal"
+famsize,categorical,Ukuran keluarga,LE3|GT3,excluded,"minimalkan fitur sensitif, identitas sekolah dan faktor tambahan; tidak diperlukan dalam scope awal"
+Pstatus,categorical,Status tinggal bersama orang tua,T|A,excluded,"minimalkan fitur sensitif, identitas sekolah dan faktor tambahan; tidak diperlukan dalam scope awal"
+Medu,ordinal,Pendidikan ibu,0–4,excluded,"minimalkan fitur sensitif, identitas sekolah dan faktor tambahan; tidak diperlukan dalam scope awal"
+Fedu,ordinal,Pendidikan ayah,0–4,excluded,"minimalkan fitur sensitif, identitas sekolah dan faktor tambahan; tidak diperlukan dalam scope awal"
+Mjob,categorical,Pekerjaan ibu,teacher|health|services|at_home|other,excluded,"minimalkan fitur sensitif, identitas sekolah dan faktor tambahan; tidak diperlukan dalam scope awal"
+Fjob,categorical,Pekerjaan ayah,teacher|health|services|at_home|other,excluded,"minimalkan fitur sensitif, identitas sekolah dan faktor tambahan; tidak diperlukan dalam scope awal"
+reason,categorical,Alasan memilih sekolah,home|reputation|course|other,excluded,"minimalkan fitur sensitif, identitas sekolah dan faktor tambahan; tidak diperlukan dalam scope awal"
+guardian,categorical,Wali siswa,mother|father|other,excluded,"minimalkan fitur sensitif, identitas sekolah dan faktor tambahan; tidak diperlukan dalam scope awal"
+traveltime,ordinal,Waktu perjalanan rumah-sekolah,1: <15 menit; 2: 15–30; 3: 30–60; 4: >60,A+B,diasumsikan tersedia saat prediksi; konfirmasi timestamp pada data lokal
+studytime,ordinal,Waktu belajar mingguan,1: <2 jam; 2: 2–5; 3: 5–10; 4: >10,A+B,diasumsikan tersedia saat prediksi; konfirmasi timestamp pada data lokal
+failures,integer,Riwayat kegagalan kelas,0–3 (kode teramati; definisi sumber kurang konsisten),A+B,diasumsikan tersedia saat prediksi; konfirmasi timestamp pada data lokal
+schoolsup,binary,Dukungan pendidikan sekolah,yes|no,A+B,diasumsikan tersedia saat prediksi; konfirmasi timestamp pada data lokal
+famsup,binary,Dukungan pendidikan keluarga,yes|no,A+B,diasumsikan tersedia saat prediksi; konfirmasi timestamp pada data lokal
+paid,binary,Kelas tambahan berbayar untuk mata pelajaran,yes|no,A+B,diasumsikan tersedia saat prediksi; konfirmasi timestamp pada data lokal
+activities,binary,Ekstrakurikuler,yes|no,A+B,diasumsikan tersedia saat prediksi; konfirmasi timestamp pada data lokal
+nursery,binary,Pernah mengikuti pendidikan usia dini,yes|no,excluded,"minimalkan fitur sensitif, identitas sekolah dan faktor tambahan; tidak diperlukan dalam scope awal"
+higher,binary,Minat melanjutkan pendidikan tinggi,yes|no,A+B,diasumsikan tersedia saat prediksi; konfirmasi timestamp pada data lokal
+internet,binary,Akses internet di rumah,yes|no,A+B,diasumsikan tersedia saat prediksi; konfirmasi timestamp pada data lokal
+romantic,binary,Hubungan romantis,yes|no,excluded,"minimalkan fitur sensitif, identitas sekolah dan faktor tambahan; tidak diperlukan dalam scope awal"
+famrel,ordinal,Kualitas hubungan keluarga,1–5,excluded,"minimalkan fitur sensitif, identitas sekolah dan faktor tambahan; tidak diperlukan dalam scope awal"
+freetime,ordinal,Waktu luang,1–5,excluded,"minimalkan fitur sensitif, identitas sekolah dan faktor tambahan; tidak diperlukan dalam scope awal"
+goout,ordinal,Tingkat aktivitas sosial,1–5,excluded,"minimalkan fitur sensitif, identitas sekolah dan faktor tambahan; tidak diperlukan dalam scope awal"
+Dalc,ordinal,Konsumsi alkohol di hari kerja,1–5,excluded,"minimalkan fitur sensitif, identitas sekolah dan faktor tambahan; tidak diperlukan dalam scope awal"
+Walc,ordinal,Konsumsi alkohol di akhir pekan,1–5,excluded,"minimalkan fitur sensitif, identitas sekolah dan faktor tambahan; tidak diperlukan dalam scope awal"
+health,ordinal,Kondisi kesehatan,1–5,excluded,"minimalkan fitur sensitif, identitas sekolah dan faktor tambahan; tidak diperlukan dalam scope awal"
+absences,integer,Jumlah ketidakhadiran sekolah,0–93 menurut dokumentasi,excluded,agregat tanpa timestamp yang jelas; hanya EDA retrospektif
+G1,integer,Nilai periode pertama,0–20,B only,tersedia setelah periode kedua
+G2,integer,Nilai periode kedua,0–20,B only,tersedia setelah periode kedua
+G3,integer,Nilai akhir tahun,0–20,target,nilai yang diprediksi; tidak boleh menjadi input

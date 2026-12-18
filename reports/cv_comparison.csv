@@ -1,0 +1,10 @@
+scenario,model,kind,cv_mae,cv_mae_std,cv_rmse,cv_r2,best_params
+A,SVR,model,2.0172734723445793,0.1395312933474651,2.7862619417967873,0.2397686967920639,"{""model__C"": 1, ""model__epsilon"": 1, ""model__gamma"": ""scale"", ""model__kernel"": ""rbf""}"
+A,Ridge,model,2.073638187845168,0.15252673751438575,2.8244184928232494,0.21450581667765042,"{""model__alpha"": 10}"
+A,Random Forest,model,2.0929069083764795,0.15996801537703248,2.765491006019489,0.24963765343495145,"{""model__max_depth"": 5, ""model__min_samples_leaf"": 3, ""model__min_samples_split"": 2, ""model__n_estimators"": 100}"
+A,Median baseline,baseline,2.4064413741598205,0.2412125644591991,3.225285846520392,-0.014480250313970178,{}
+B,G2 baseline,baseline,0.7899365197908887,0.08894814716152222,1.335834485252653,0.8246196647579888,{}
+B,SVR,model,0.8091774870466235,0.1129031054520122,1.2883814092819843,0.8384923056186832,"{""model__C"": 1, ""model__epsilon"": 0.1, ""model__kernel"": ""linear""}"
+B,Ridge,model,0.8165512669535552,0.10865810110510049,1.2786568956532722,0.8404289826034347,"{""model__alpha"": 10}"
+B,Random Forest,model,0.8431694907649867,0.12128875690876408,1.2854471880909804,0.8371268333964836,"{""model__max_depth"": 5, ""model__min_samples_leaf"": 3, ""model__min_samples_split"": 2, ""model__n_estimators"": 200}"
+B,Median baseline,baseline,2.4064413741598205,0.2412125644591991,3.225285846520392,-0.014480250313970178,{}

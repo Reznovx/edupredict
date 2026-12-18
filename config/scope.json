@@ -1,0 +1,41 @@
+{
+  "dataset": "student-por.csv",
+  "source": "https://archive.ics.uci.edu/dataset/320/student+performance",
+  "doi": "10.24432/C5TG7T",
+  "raw_sha256": "a7594a11d7771c0efe1a740824e0e833da9c4cad07c39a9766a874575563fb3f",
+  "target": "G3",
+  "grade_range": [
+    0,
+    20
+  ],
+  "seed": 42,
+  "test_size": 0.2,
+  "scenarios": {
+    "A": [
+      "studytime",
+      "failures",
+      "traveltime",
+      "schoolsup",
+      "famsup",
+      "paid",
+      "activities",
+      "higher",
+      "internet"
+    ],
+    "B": [
+      "studytime",
+      "failures",
+      "traveltime",
+      "schoolsup",
+      "famsup",
+      "paid",
+      "activities",
+      "higher",
+      "internet",
+      "G1",
+      "G2"
+    ]
+  },
+  "split_manifest": "data/splits/split_manifest.csv",
+  "feature_timing_note": "A assumes selected questionnaire fields are known before G1; B after G2. No timestamp proof in UCI. Absences is not a model feature."
+}

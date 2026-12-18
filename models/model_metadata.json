@@ -1,0 +1,80 @@
+{
+  "target": "G3",
+  "grade_range": [
+    0,
+    20
+  ],
+  "train_rows": 519,
+  "holdout_rows": 130,
+  "holdout_used": false,
+  "selection_metric": "mean CV MAE",
+  "source_sha256": "a7594a11d7771c0efe1a740824e0e833da9c4cad07c39a9766a874575563fb3f",
+  "manifest_sha256": "8739a84bd7d11baa1740f8a9e204bc024488b9adb862c6829cd8482c0b330582",
+  "scenarios": {
+    "A": {
+      "algorithm": "SVR",
+      "features": [
+        "studytime",
+        "failures",
+        "traveltime",
+        "schoolsup",
+        "famsup",
+        "paid",
+        "activities",
+        "higher",
+        "internet"
+      ],
+      "cv_mae": 2.0172734723445793,
+      "cv_rmse": 2.7862619417967873,
+      "cv_r2": 0.2397686967920639,
+      "best_params": {
+        "model__C": 1,
+        "model__epsilon": 1,
+        "model__gamma": "scale",
+        "model__kernel": "rbf"
+      },
+      "best_baseline": "Median baseline",
+      "baseline_cv_mae": 2.4064413741598205,
+      "outperforms_baseline_cv": true,
+      "file": "models/best_model_A.joblib",
+      "sha256": "3a5b36100ccc6f4eabde2915168dc2da3e39a73165c3eb07b36cc1873e8b3676"
+    },
+    "B": {
+      "algorithm": "SVR",
+      "features": [
+        "studytime",
+        "failures",
+        "traveltime",
+        "schoolsup",
+        "famsup",
+        "paid",
+        "activities",
+        "higher",
+        "internet",
+        "G1",
+        "G2"
+      ],
+      "cv_mae": 0.8091774870466235,
+      "cv_rmse": 1.2883814092819843,
+      "cv_r2": 0.8384923056186832,
+      "best_params": {
+        "model__C": 1,
+        "model__epsilon": 0.1,
+        "model__kernel": "linear"
+      },
+      "best_baseline": "G2 baseline",
+      "baseline_cv_mae": 0.7899365197908887,
+      "outperforms_baseline_cv": false,
+      "file": "models/best_model_B.joblib",
+      "sha256": "fd4990896ad754f1a35a10ec94398c9f875b07de0c1d9972b9e0191091f68a67"
+    }
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "joblib": "1.5.3"
+  }
+}
